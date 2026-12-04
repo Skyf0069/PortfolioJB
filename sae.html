@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jonathan BALBAS — SAÉ</title>
+<title>Jonathan BALBAS · SAÉ</title>
 <link rel="icon" type="image/svg+xml" href="assets/favicon/favicon.svg">
 <link rel="icon" type="image/png" href="assets/favicon/favicon-96x96.png" sizes="96x96">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
@@ -21,72 +21,76 @@
   .sae-proof li strong{color:var(--text);font-weight:600;}
   .sae-role{margin-top:12px;display:inline-flex;}
 
-  /* Skynium ECOGREEN section */
-  .ecogreen{margin-top:48px;border:1px solid rgba(31,230,255,.22);border-radius:var(--radius-lg);
-    background:radial-gradient(120% 130% at 15% 0%,rgba(31,138,91,.16),transparent 55%),linear-gradient(160deg,var(--panel),var(--black-2));
-    padding:clamp(28px,4vw,44px);overflow:hidden;}
+  /* Skynium ECOGREEN : noir, rouge et blanc */
+  .ecogreen{margin-top:48px;border:1px solid var(--line-strong);border-radius:var(--radius-lg);
+    background:linear-gradient(160deg,var(--panel),var(--black-2));padding:clamp(28px,4vw,44px);overflow:hidden;}
   .eco-head{max-width:640px;}
   .eco-badge{display:inline-flex;align-items:center;gap:.55em;font-family:var(--font-head);font-weight:600;font-size:.82rem;
-    letter-spacing:.04em;padding:7px 14px;border-radius:999px;border:1px solid rgba(31,230,255,.4);color:#5ef0c0;
-    background:rgba(31,230,255,.07);margin-bottom:18px;}
+    letter-spacing:.04em;padding:7px 14px;border-radius:999px;border:1px solid rgba(255,17,38,.5);color:var(--red-bright);
+    background:rgba(255,17,38,.08);margin-bottom:18px;}
   .eco-badge svg{width:16px;height:16px;}
-  .eco-head h3{font-size:clamp(1.3rem,2.4vw,1.8rem);margin-bottom:.4em;}
+  .eco-head h2{font-size:clamp(1.3rem,2.4vw,1.8rem);margin-bottom:.4em;}
   .eco-head p{font-size:.98rem;margin-bottom:0;}
   .eco-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:26px;}
   .eco-card{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:14px;
-    background:rgba(8,8,12,.5);border:1px solid var(--line-strong);transition:transform .3s var(--ease),border-color .3s,background .3s;}
-  .eco-card:hover{transform:translateY(-4px);border-color:rgba(31,230,255,.5);background:rgba(31,230,255,.05);}
-  .eco-ic{width:40px;height:40px;flex:none;display:grid;place-items:center;border-radius:11px;background:rgba(31,230,255,.1);color:#5ef0c0;}
+    background:rgba(8,8,10,.5);border:1px solid var(--line-strong);transition:transform .3s var(--ease),border-color .3s,background .3s;}
+  .eco-card:hover{transform:translateY(-4px);border-color:rgba(255,17,38,.5);background:rgba(255,17,38,.05);}
+  .eco-ic{width:40px;height:40px;flex:none;display:grid;place-items:center;border-radius:11px;background:rgba(255,17,38,.12);color:var(--red-bright);}
   .eco-ic svg{width:21px;height:21px;}
   .eco-txt{display:flex;flex-direction:column;line-height:1.3;min-width:0;}
   .eco-txt b{font-family:var(--font-head);font-size:1rem;}
   .eco-txt span{font-size:.78rem;color:var(--muted);}
-  .eco-go{margin-left:auto;color:#5ef0c0;font-size:1.1rem;flex:none;}
+  .eco-go{margin-left:auto;color:#fff;font-size:1.1rem;flex:none;}
 
-  /* --- Skynium HUBJ - Projects section (couleurs HUBJ) --- */
-  .hubjp{--hp-primary:#0171BA;--hp-secondary:#22BCEA;--hp-tertiary:#FBBA03;--hp-quaternary:#073245;
-    margin-top:48px;border:1px solid rgba(34,188,234,.28);border-radius:var(--radius-lg);
-    background:radial-gradient(120% 130% at 12% 0%,rgba(1,113,186,.22),transparent 55%),linear-gradient(160deg,var(--hp-quaternary),var(--black-2));
-    padding:clamp(28px,4vw,44px);overflow:hidden;}
+  /* --- Skynium HUBJ-R - Projects : fond neutre, petites touches de couleurs HUBJ-R --- */
+  .hubjp{margin-top:48px;border:1px solid var(--line-strong);border-top:4px solid var(--hubj-blue);border-radius:var(--radius-lg);
+    background:linear-gradient(160deg,var(--panel),var(--black-2));padding:clamp(28px,4vw,44px);overflow:hidden;}
   .hubjp-head{max-width:640px;}
   .hubjp-badge{display:inline-flex;align-items:center;gap:.55em;font-family:var(--font-head);font-weight:600;font-size:.82rem;
-    letter-spacing:.04em;padding:7px 14px;border-radius:999px;border:1px solid rgba(251,186,3,.5);color:var(--hp-tertiary);
+    letter-spacing:.04em;padding:7px 14px;border-radius:999px;border:1px solid rgba(251,186,3,.6);color:var(--hubj-yellow);
     background:rgba(251,186,3,.08);margin-bottom:18px;}
   .hubjp-badge svg{width:16px;height:16px;}
-  .hubjp-head h3{font-size:clamp(1.3rem,2.4vw,1.8rem);margin-bottom:.4em;}
+  .hubjp-head h2{font-size:clamp(1.3rem,2.4vw,1.8rem);margin-bottom:.4em;}
   .hubjp-head p{font-size:.98rem;margin-bottom:0;}
   .hubjp-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:26px;}
   .hubjp-card{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:14px;
-    background:rgba(7,50,69,.55);border:1px solid rgba(34,188,234,.32);transition:transform .3s var(--ease),border-color .3s,background .3s;}
-  .hubjp-card:hover{transform:translateY(-4px);border-color:rgba(34,188,234,.65);background:rgba(34,188,234,.08);}
-  .hubjp-ic{width:40px;height:40px;flex:none;display:grid;place-items:center;border-radius:11px;background:rgba(34,188,234,.14);color:var(--hp-secondary);}
+    background:rgba(8,8,10,.5);border:1px solid var(--line-strong);transition:transform .3s var(--ease),border-color .3s,background .3s;}
+  .hubjp-card:hover{transform:translateY(-4px);border-color:rgba(34,188,234,.6);}
+  .hubjp-ic{width:40px;height:40px;flex:none;display:grid;place-items:center;border-radius:11px;background:rgba(34,188,234,.12);color:var(--hubj-cyan);}
   .hubjp-ic svg{width:21px;height:21px;}
   .hubjp-txt{display:flex;flex-direction:column;line-height:1.3;min-width:0;}
   .hubjp-txt b{font-family:var(--font-head);font-size:1rem;color:#fff;}
   .hubjp-txt span{font-size:.78rem;color:var(--muted);}
-  .hubjp-go{margin-left:auto;color:var(--hp-tertiary);font-size:1.1rem;flex:none;}
+  .hubjp-go{margin-left:auto;color:var(--hubj-yellow);font-size:1.1rem;flex:none;}
 
   /* --- Team Miis assis sur les blocs SAÉ --- */
   .sae-grid{margin-top:160px;}
+  .sae-year{margin-top:64px;margin-bottom:0;}
+  .sae-grid.sae-grid-s3{margin-top:160px;}
+  .mii-rayane{width:96px;top:-164px;right:28px;}
   .sae.mii-card{overflow:visible;}
   .mii{position:absolute;pointer-events:none;z-index:7;filter:drop-shadow(0 12px 16px rgba(0,0,0,.55));}
   @media (prefers-reduced-motion:no-preference){.mii{animation:mii-bob 4.5s ease-in-out infinite;}}
   @keyframes mii-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
   .mii-unsal{width:124px;top:-148px;right:26px;}
   .mii-bedis{width:140px;top:-148px;right:18px;}
-  .mii-helina{width:118px;bottom:0;right:12px;animation:none;}
+  .mii-helina{width:104px;bottom:0;right:14px;animation:none;}
+  #sae203{padding-bottom:150px;}
 
-  /* --- Team HUBJ section --- */
+  /* --- Team HUBJ-R section --- */
   .hubj{position:relative;margin-top:74px;border-top:1px solid var(--line);padding-top:clamp(44px,6vw,76px);}
   .mii-jonathan{position:absolute;bottom:100%;left:calc(50% - 50vw);width:210px;z-index:6;margin-bottom:-26px;pointer-events:none;filter:drop-shadow(0 12px 18px rgba(0,0,0,.55));}
   .hubj-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,58px);align-items:center;}
   .hubj-body .initials{display:flex;gap:8px;margin:0 0 20px;}
-  .hubj-body .initials span{width:44px;height:44px;display:grid;place-items:center;border-radius:11px;font-family:var(--font-head);font-weight:700;font-size:1.15rem;background:rgba(255,17,38,.12);border:1px solid rgba(255,17,38,.4);color:var(--red-bright);}
-  .hubj-body h3{font-size:clamp(1.7rem,3vw,2.4rem);margin-bottom:.5em;}
+  .hubj-body .initials span{width:44px;height:44px;display:grid;place-items:center;border-radius:11px;font-family:var(--font-head);font-weight:700;font-size:1.15rem;background:rgba(1,113,186,.14);border:1px solid rgba(34,188,234,.5);color:var(--hubj-cyan);}
+  .hubj-body .initials span:last-child{background:rgba(251,186,3,.12);border-color:rgba(251,186,3,.6);color:var(--hubj-yellow);}
+  .hubj-body h2{font-size:clamp(1.7rem,3vw,2.4rem);margin-bottom:.5em;}
   .hubj-body p{font-size:1.02rem;}
   .hubj-names{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;}
   .hubj-frame{position:relative;background:#0a0a10;border:1px solid var(--line-strong);border-radius:14px;padding:16px;box-shadow:var(--shadow),0 0 50px -16px var(--red-glow);transform:rotate(-1.4deg);}
   .hubj-frame img{display:block;width:100%;border-radius:6px;}
+  .hubj-photos{display:flex;flex-direction:column;gap:46px;}
+  .hubj-frame-2{transform:rotate(1.4deg);}
   .hubj-frame figcaption{font-family:var(--font-serif);font-style:italic;color:var(--muted);text-align:center;padding:13px 6px 3px;font-size:.95rem;}
   .pin{position:absolute;width:30px;height:30px;color:var(--red);z-index:3;filter:drop-shadow(0 3px 4px rgba(0,0,0,.55));}
   .pin svg{width:100%;height:100%;display:block;}
@@ -105,34 +109,61 @@
     .sae-grid{margin-top:66px;gap:42px;}
     .mii-unsal{width:82px;top:-34px;right:10px;}
     .mii-bedis{width:90px;top:-36px;right:8px;}
+    .mii-rayane{width:66px;top:-110px;right:10px;}
+    .sae-grid.sae-grid-s3{margin-top:110px;}
+    .hubj-frame-2{transform:none;}
     .mii-helina{width:86px;right:8px;}
     .mii-jonathan{width:130px;margin-bottom:-6px;}
     .hubj-frame{transform:none;}
     .hubj-body .initials span{width:40px;height:40px;font-size:1.05rem;}
   }
+
+  /* --- Compétences du PPN --- */
+  .comp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:8px;}
+  .comp{border:1px solid var(--line-strong);border-radius:16px;padding:16px 18px;background:linear-gradient(160deg,var(--panel),var(--black-2));}
+  .comp b{display:block;font-family:var(--font-head);font-size:.98rem;color:#fff;margin-bottom:4px;}
+  .comp .cc{font-family:var(--font-head);font-size:.72rem;font-weight:700;letter-spacing:.14em;color:var(--red-bright);}
+  .comp p{font-size:.86rem;margin:6px 0 0;}
+  .comp a{color:#fff;text-decoration:underline;text-underline-offset:3px;}
+  /* --- Cartes SAÉ en STAR --- */
+  .sae-grid{grid-template-columns:repeat(auto-fit,minmax(360px,1fr));}
+  .sae .official{display:block;font-size:.82rem;color:var(--muted-2);margin-top:2px;}
+  .sae .ac{margin-top:12px;font-size:.82rem;color:var(--muted);}
+  .sae .ac b{color:#fff;font-family:var(--font-head);font-size:.74rem;letter-spacing:.08em;}
+  .star{margin-top:16px;border-top:1px dashed var(--line);padding-top:12px;}
+  .star summary{cursor:pointer;font-family:var(--font-head);font-weight:600;font-size:.86rem;color:#fff;list-style:none;display:flex;align-items:center;gap:.5em;}
+  .star summary::-webkit-details-marker{display:none;}
+  .star summary::before{content:"+";display:grid;place-items:center;width:22px;height:22px;border-radius:50%;border:1px solid var(--red);color:var(--red-bright);font-weight:700;}
+  .star[open] summary::before{content:"−";}
+  .star dl{margin:12px 0 0;display:grid;gap:10px;}
+  .star dt{font-family:var(--font-head);font-size:.7rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--red-bright);}
+  .star dd{margin:2px 0 0;font-size:.9rem;color:var(--muted);line-height:1.5;}
+  .star dd ul{margin:4px 0 0;padding-left:1.1em;}
+  .star dd li{margin-bottom:3px;}
+  .star dd strong{color:#fff;}
 </style>
 </head>
-<body data-title-fr="Jonathan BALBAS — SAÉ" data-title-en="Jonathan BALBAS — SAÉ projects">
-
-<canvas id="heart-field"></canvas>
+<body data-title-fr="Jonathan BALBAS · SAÉ" data-title-en="Jonathan BALBAS · SAÉ projects">
+<a class="skip" href="#contenu"><span lang="fr">Aller au contenu</span><span lang="en">Skip to content</span></a>
+<canvas id="heart-field" aria-hidden="true"></canvas>
 <div class="page-wrap">
 
 <header class="site-header">
   <div class="nav-inner">
-    <a class="brand" href="index.html" aria-label="Accueil">
-      <svg class="heart-mark" viewBox="0 0 24 24" fill="currentColor" style="color:var(--red)"><path d="M12 21s-7.5-4.9-10-9.6C.3 8 1.8 4.6 5.2 4.1 7.5 3.8 9.6 5 12 7.4 14.4 5 16.5 3.8 18.8 4.1c3.4.5 4.9 3.9 3.2 7.3C19.5 16.1 12 21 12 21z"/></svg>
+    <a class="brand" href="index.html" aria-label="Accueil, Jonathan BALBAS">
+      <svg class="heart-mark" viewBox="0 0 24 24" fill="currentColor" style="color:var(--red)" aria-hidden="true"><path d="M12 21s-7.5-4.9-10-9.6C.3 8 1.8 4.6 5.2 4.1 7.5 3.8 9.6 5 12 7.4 14.4 5 16.5 3.8 18.8 4.1c3.4.5 4.9 3.9 3.2 7.3C19.5 16.1 12 21 12 21z"/></svg>
       <span class="brand-txt"><b>Jonathan BALBAS</b><span>United By Music</span></span>
     </a>
-    <button class="burger" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-    <ul class="nav-links">
+    <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    <nav aria-label="Menu principal">
+    <ul class="nav-links" id="menu">
       <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
-      <li><a href="cv.html" data-i18n="nav.cv">CV</a></li>
-      <li><a href="sae.html" class="active" data-i18n="nav.sae">SAÉ</a></li>
-      <li><a href="labo.html" data-i18n="nav.labo">Laboratoire</a></li>
+      <li><a href="cv.html" data-i18n="nav.cv">Parcours</a></li>
+      <li><a href="sae.html" class="active" aria-current="page" data-i18n="nav.sae">SAÉ</a></li>
       <li><a href="projets.html" data-i18n="nav.projets">Projets</a></li>
-      <li><a href="passions.html" data-i18n="nav.passions">Passions</a></li>
-      <li><a href="manifeste.html" data-i18n="nav.why">Manifeste</a></li>
+      <li><a href="apropos.html" data-i18n="nav.about">À propos</a></li>
     </ul>
+    </nav>
     <div class="nav-right">
       <div class="lang-toggle" role="group" aria-label="Langue / Language">
         <button data-lang="fr">FR</button>
@@ -142,172 +173,288 @@
   </div>
 </header>
 
-<main>
+<main id="contenu">
 <section class="block container">
   <div class="sec-head reveal">
-    <span class="kicker" lang="fr">BUT R&amp;T · Situations d'apprentissage</span>
-    <span class="kicker" lang="en">Networks &amp; Telecom · Learning situations</span>
-    <h2 lang="fr">Mes <span class="grad-text">SAÉ</span></h2>
-    <h2 lang="en">My <span class="grad-text">SAÉ</span> projects</h2>
-    <p class="lead" lang="fr">Les Situations d'Apprentissage et d'Évaluation rythment le BUT R&amp;T : des projets concrets, du réseau à l'IoT, de la cybersécurité au traitement de données.</p>
-    <p class="lead" lang="en">The "SAÉ" are the hands-on, graded projects that structure the Networks &amp; Telecom degree: from networking to IoT, cybersecurity to data processing.</p>
+    <span class="kicker" lang="fr">BUT R&amp;T · parcours Cybersécurité</span>
+    <span class="kicker" lang="en">Networks &amp; Telecom · Cybersecurity track</span>
+    <h1 lang="fr">Mes <span class="grad-text">SAÉ</span></h1>
+    <h1 lang="en">My <span class="grad-text">SAÉ</span> projects</h1>
+    <p class="lead" lang="fr">Les SAÉ sont les projets notés du BUT. Pour chacun, je donne la compétence travaillée et ma démarche avec la méthode STAR : la situation, ma tâche, mes actions, puis le résultat et ce que j'en retiens.</p>
+    <p class="lead" lang="en">The SAÉ are the graded projects of my degree. For each, I give the skill involved and my approach with the STAR method: the situation, my task, my actions, then the result and what I learned.</p>
   </div>
 
-  <div class="sae-grid">
-    <article class="sae reveal mii-card">
-      <img class="mii mii-unsal" src="assets/img/team/unsal.png" alt="Unsal" loading="lazy">
-      <span class="num">01</span>
-      <span class="code">SAÉ 1.01</span>
-      <h3 lang="fr">CTF réseau &amp; récupération de données</h3>
-      <h3 lang="en">Network CTF &amp; data recovery</h3>
-      <p lang="fr">Capture The Flag orienté réseau : récupération de données et exploitation de failles par <strong>injections SQL et XML</strong>. Approche offensive pour comprendre comment mieux défendre.</p>
-      <p lang="en">Network-focused Capture The Flag: data recovery and vulnerability exploitation via <strong>SQL and XML injections</strong>. An offensive approach to better understand defence.</p>
-      <div class="tag-row"><span class="tag red">CTF</span><span class="tag">SQL</span><span class="tag">XML</span><span class="tag" lang="fr">Cybersécurité</span><span class="tag" lang="en">Cybersecurity</span></div>
-    </article>
-
-    <article class="sae reveal mii-card">
-      <img class="mii mii-bedis" src="assets/img/team/bedis.png" alt="Bédis" loading="lazy">
-      <span class="num">02</span>
-      <span class="code">SAÉ 1.02</span>
-      <h3 lang="fr">Analyse approfondie d'un réseau</h3>
-      <h3 lang="en">In-depth network analysis</h3>
-      <p lang="fr">Analyse complète d'un réseau personnel : découverte et identification des hôtes avec <strong>fping</strong> et <strong>nmap</strong>, relevé des <strong>adresses MAC</strong> et fabricants, détection des <strong>systèmes d'exploitation</strong>, et cartographie des services ouverts en <strong>TCP/UDP</strong>. Restitution en schéma réseau (Inkscape) et rapport technique.</p>
-      <p lang="en">Full analysis of a personal network: host discovery and identification with <strong>fping</strong> and <strong>nmap</strong>, capturing <strong>MAC addresses</strong> and vendors, detecting <strong>operating systems</strong>, and mapping open <strong>TCP/UDP</strong> services. Delivered as a network diagram (Inkscape) and a technical report.</p>
-      <div class="tag-row"><span class="tag">nmap 7.95</span><span class="tag">fping</span><span class="tag">TCP / UDP</span><span class="tag">MAC / OS</span><span class="tag">Inkscape</span></div>
-      <div class="sae-proof">
-        <span class="pl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg><span lang="fr">Preuves concrètes</span><span lang="en">Concrete proof</span></span>
-        <ul lang="fr">
-          <li><strong>26 hôtes actifs</strong> identifiés sur un réseau /24 (254 adresses).</li>
-          <li>Balayage complet du réseau en <strong>~14,5 s</strong> (ping sweep fping + scan nmap).</li>
-          <li>Distinction <strong>Wi-Fi / Ethernet</strong> par analyse des temps de latence.</li>
-          <li>Livrables : <strong>schéma réseau</strong> (Inkscape) + rapport technique de 12 pages.</li>
-        </ul>
-        <ul lang="en">
-          <li><strong>26 active hosts</strong> identified across a /24 network (254 addresses).</li>
-          <li>Full network sweep in <strong>~14.5 s</strong> (fping ping sweep + nmap scan).</li>
-          <li><strong>Wi-Fi / Ethernet</strong> told apart through latency analysis.</li>
-          <li>Deliverables: <strong>network diagram</strong> (Inkscape) + 12-page technical report.</li>
-        </ul>
-      </div>
-    </article>
-
-    <article class="sae reveal">
-      <span class="num">04</span>
-      <span class="code">SAÉ 1.04</span>
-      <h3 lang="fr">Création d'un site web — ce portfolio</h3>
-      <h3 lang="en">Building a website — this portfolio</h3>
-      <p lang="fr">Conception et développement d'un site web personnel. <strong>Vous y êtes :</strong> ce portfolio en est le résultat, ici réinventé aux couleurs de l'Eurovision 2025.</p>
-      <p lang="en">Designing and developing a personal website. <strong>You're looking at it:</strong> this very portfolio is the deliverable, here reimagined in Eurovision 2025 colours.</p>
-      <div class="tag-row"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span><span class="tag red" lang="fr">Vous êtes ici ♥</span><span class="tag red" lang="en">You are here ♥</span></div>
-    </article>
-
-    <article class="sae reveal">
-      <span class="num">03</span>
-      <span class="code">SAÉ 1.03 · NaturaLink</span>
-      <h3 lang="fr">Caméra IP &amp; détection de mouvement</h3>
-      <h3 lang="en">IP camera &amp; motion detection</h3>
-      <p lang="fr"><strong>NaturaLink</strong> : une station de monitoring autonome de la faune urbaine. Traitement d'un flux <strong>caméra IP</strong> sous <strong>Matlab</strong> pour détecter et trier automatiquement les passages d'animaux.</p>
-      <p lang="en"><strong>NaturaLink</strong>: an autonomous urban-wildlife monitoring station. Processing an <strong>IP camera</strong> stream in <strong>Matlab</strong> to automatically detect and sort animal sightings.</p>
-      <div class="tag-row"><span class="tag">Matlab</span><span class="tag">IP Cam</span><span class="tag" lang="fr">Traitement du signal</span><span class="tag" lang="en">Signal processing</span><span class="tag cyan">Green IT</span></div>
-      <div class="sae-proof">
-        <span class="pl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg><span lang="fr">Preuves concrètes</span><span lang="en">Concrete proof</span></span>
-        <ul lang="fr">
-          <li>Détection par <strong>fond adaptatif</strong> : gère la lumière changeante en extérieur.</li>
-          <li>Logique <strong>Green IT</strong> à deux niveaux : veille basse résolution → capture haute résolution sur mouvement.</li>
-          <li>Tri automatique distinguant le <strong>bruit</strong> (vent, pluie) du <strong>signal utile</strong> (trajectoire animale).</li>
-          <li>Dimension éthique : <strong>détection de présence humaine</strong> → floutage / suppression de la séquence.</li>
-        </ul>
-        <ul lang="en">
-          <li><strong>Adaptive background</strong> detection: copes with changing outdoor light.</li>
-          <li>Two-tier <strong>Green IT</strong> logic: low-res standby → high-res capture on motion.</li>
-          <li>Automatic sorting that tells <strong>noise</strong> (wind, rain) from <strong>useful signal</strong> (animal trajectory).</li>
-          <li>Ethical layer: <strong>human-presence detection</strong> → face blurring / sequence deletion.</li>
-        </ul>
-        <span class="tag red sae-role" lang="fr">Mon rôle : spécialiste détection · équipe de 4</span>
-        <span class="tag red sae-role" lang="en">My role: detection specialist · team of 4</span>
-      </div>
-    </article>
-
-    <article class="sae reveal mii-card">
-      <img class="mii mii-helina" src="assets/img/team/helina.png" alt="Hélina" loading="lazy">
-      <span class="num">03</span>
-      <span class="code">SAÉ 2.03</span>
-      <h3 lang="fr">Agrégateur de flux RSS de supervision</h3>
-      <h3 lang="en">RSS monitoring aggregator</h3>
-      <p lang="fr">Système professionnel d'<strong>agrégation de flux RSS</strong> entre plusieurs ordinateurs, pour surveiller et remonter automatiquement les problèmes de fonctionnement des machines.</p>
-      <p lang="en">A professional <strong>RSS aggregation system</strong> spanning multiple computers, to monitor and automatically surface machine malfunctions.</p>
-      <div class="tag-row"><span class="tag">RSS</span><span class="tag" lang="fr">Supervision</span><span class="tag" lang="en">Monitoring</span><span class="tag" lang="fr">Multi-postes</span><span class="tag" lang="en">Multi-host</span></div>
-    </article>
-
-    <article class="sae reveal">
-      <span class="num">04</span>
-      <span class="code">SAÉ 2.04</span>
-      <h3 lang="fr">Projet intégratif : chaîne IoT &amp; supervision</h3>
-      <h3 lang="en">Integrative project: IoT pipeline &amp; monitoring</h3>
-      <p lang="fr">Capteurs environnementaux sur carte <strong>STM32 WB55</strong> reliés en <strong>Bluetooth Low Energy</strong> à un <strong>Raspberry Pi</strong>, qui publie sur un broker <strong>MQTT (Mosquitto)</strong>. Un pont vers un <strong>VPS</strong> redistribue les données à un cluster de <strong>VMs</strong> pour stockage et visualisation.</p>
-      <p lang="en">Environmental sensors on an <strong>STM32 WB55</strong> board linked over <strong>Bluetooth Low Energy</strong> to a <strong>Raspberry Pi</strong>, publishing to an <strong>MQTT (Mosquitto)</strong> broker. A bridge to a <strong>VPS</strong> dispatches the data to a cluster of <strong>VMs</strong> for storage and visualisation.</p>
-      <div class="tag-row"><span class="tag">STM32 WB55</span><span class="tag">BLE</span><span class="tag">Raspberry Pi</span><span class="tag">Mosquitto</span><span class="tag">InfluxDB</span><span class="tag cyan">Grafana</span></div>
-      <div class="sae-proof">
-        <span class="pl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg><span lang="fr">Preuves concrètes</span><span lang="en">Concrete proof</span></span>
-        <ul lang="fr">
-          <li><strong>5 capteurs</strong> sur la sonde : UV, luminosité, humidité, pression, température.</li>
-          <li>Chaîne complète : <strong>STM32 → BLE → Raspberry Pi → MQTT → VPS → VMs</strong>.</li>
-          <li>Stockage en <strong>MariaDB / InfluxDB</strong>, dashboards <strong>Grafana</strong> + affichage temps réel sur <strong>M5Stack</strong>.</li>
-          <li>Scripts en <strong>Python</strong> (paho-mqtt, bleak) pour l'acquisition et le pont VPS.</li>
-        </ul>
-        <ul lang="en">
-          <li><strong>5 sensors</strong> on the probe: UV, light, humidity, pressure, temperature.</li>
-          <li>End-to-end chain: <strong>STM32 → BLE → Raspberry Pi → MQTT → VPS → VMs</strong>.</li>
-          <li>Storage in <strong>MariaDB / InfluxDB</strong>, <strong>Grafana</strong> dashboards + real-time display on <strong>M5Stack</strong>.</li>
-          <li><strong>Python</strong> scripts (paho-mqtt, bleak) for acquisition and the VPS bridge.</li>
-        </ul>
-        <span class="tag red sae-role" lang="fr">Mon rôle : infrastructure &amp; stockage · équipe de 4</span>
-        <span class="tag red sae-role" lang="en">My role: infrastructure &amp; storage · team of 4</span>
-      </div>
-    </article>
-  </div>
-
-  <!-- TEAM HUBJ -->
-  <section class="hubj reveal">
-    <img class="mii-jonathan" src="assets/img/team/jonathan.png" alt="Jonathan" loading="lazy">
-    <div class="hubj-grid">
-      <div class="hubj-body">
-        <div class="initials"><span>H</span><span>U</span><span>B</span><span>J</span></div>
-        <span class="kicker" lang="fr">La team · SAÉ de groupe</span>
-        <span class="kicker" lang="en">The team · Group SAÉ</span>
-        <h3 lang="fr">Team <span class="grad-text">HUBJ</span></h3>
-        <h3 lang="en">Team <span class="grad-text">HUBJ</span></h3>
-        <p lang="fr"><strong>Hélina, Unsal, Bédis &amp; Jonathan.</strong> Nous avons mené l'ensemble de nos SAÉ de groupe ensemble, et nous souhaitons poursuivre l'aventure l'année prochaine. Au-delà des projets, une véritable complicité s'est installée : ils sont devenus comme une nouvelle famille, et je me sens pleinement à ma place à leurs côtés.</p>
-        <p lang="en"><strong>Hélina, Unsal, Bédis &amp; Jonathan.</strong> We carried out all of our group SAÉ together, and we intend to continue the adventure next year. Beyond the projects, a genuine bond has formed: they have become like a new family, and I feel completely at home by their side.</p>
-        <div class="hubj-names">
-          <span class="tag red">Hélina</span><span class="tag red">Unsal</span><span class="tag red">Bédis</span><span class="tag red">Jonathan</span>
-        </div>
-      </div>
-      <figure class="hubj-frame">
-        <span class="pin pin-tl"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.9-10-9.6C.3 8 1.8 4.6 5.2 4.1 7.5 3.8 9.6 5 12 7.4 14.4 5 16.5 3.8 18.8 4.1c3.4.5 4.9 3.9 3.2 7.3C19.5 16.1 12 21 12 21z"/></svg></span>
-        <span class="pin pin-tr"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.9-10-9.6C.3 8 1.8 4.6 5.2 4.1 7.5 3.8 9.6 5 12 7.4 14.4 5 16.5 3.8 18.8 4.1c3.4.5 4.9 3.9 3.2 7.3C19.5 16.1 12 21 12 21z"/></svg></span>
-        <span class="pin pin-bl"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.9-10-9.6C.3 8 1.8 4.6 5.2 4.1 7.5 3.8 9.6 5 12 7.4 14.4 5 16.5 3.8 18.8 4.1c3.4.5 4.9 3.9 3.2 7.3C19.5 16.1 12 21 12 21z"/></svg></span>
-        <span class="pin pin-br"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.9-10-9.6C.3 8 1.8 4.6 5.2 4.1 7.5 3.8 9.6 5 12 7.4 14.4 5 16.5 3.8 18.8 4.1c3.4.5 4.9 3.9 3.2 7.3C19.5 16.1 12 21 12 21z"/></svg></span>
-        <img src="assets/img/team/all3.jpg" alt="Team HUBJ — Hélina, Unsal, Bédis &amp; Jonathan" loading="lazy">
-        <figcaption lang="fr">United By Music — et par l'amitié ♥</figcaption>
-        <figcaption lang="en">United By Music — and by friendship ♥</figcaption>
-      </figure>
+  <section class="reveal" aria-labelledby="comp-titre" style="margin-bottom:56px">
+    <h2 id="comp-titre" class="kicker" lang="fr">Les compétences du BUT et mes preuves</h2>
+    <h2 class="kicker" lang="en">The degree's skills and my proof</h2>
+    <p lang="fr" style="max-width:70ch">Le programme national (PPN) du BUT R&amp;T est construit autour de compétences. Chaque SAÉ en travaille une ou plusieurs. Voici où je les ai mises en pratique.</p>
+    <p lang="en" style="max-width:70ch">The national curriculum of the degree is built around skills. Each SAÉ works on one or more of them. Here is where I put them into practice.</p>
+    <div class="comp-grid">
+      <div class="comp"><span class="cc">RT1</span><b lang="fr">Administrer les réseaux et l’Internet</b><b lang="en">Administer networks and the Internet</b><p><a href="#sae101">1.01</a> · <a href="#sae102">1.02</a> · <a href="#sae204">2.04</a> · <a href="#r315">R3.15</a> · <a href="#sae302">3.02</a></p></div>
+      <div class="comp"><span class="cc">RT2</span><b lang="fr">Connecter les entreprises et les usagers</b><b lang="en">Connect businesses and users</b><p><a href="#sae103">1.03</a> · <a href="#sae204">2.04</a> · <a href="#r315">R3.15</a> · <a href="#sae301">3.01</a> · <a href="#sae302">3.02</a></p></div>
+      <div class="comp"><span class="cc">RT3</span><b lang="fr">Créer des outils et des applications informatiques pour les R&amp;T</b><b lang="en">Build IT tools and applications</b><p><a href="#sae104">1.04</a> · <a href="#sae203">2.03</a> · <a href="#sae204">2.04</a> · <a href="#r315">R3.15</a> · <a href="#sae302">3.02</a></p></div>
+      <div class="comp"><span class="cc">CYBER</span><b lang="fr">Administrer et surveiller un système d’information sécurisé</b><b lang="en">Administer and monitor a secure information system</b><p lang="fr">Les deux compétences du parcours Cybersécurité, travaillées à partir du semestre 3.</p><p lang="en">The two Cybersecurity track skills, worked on from semester 3.</p></div>
     </div>
   </section>
 
-  <!-- SKYNIUM HUBJ - PROJECTS -->
+  <h2 class="kicker reveal" lang="fr">1re année</h2><h2 class="kicker reveal" lang="en">First year</h2>
+  <div class="sae-grid">
+    <article class="sae reveal mii-card" id="sae101">
+      <img class="mii mii-unsal" src="assets/img/team/unsal.png" alt="" loading="lazy">
+      <span class="num" aria-hidden="true">01</span>
+      <span class="code">SAÉ 1.01</span>
+      <h3 lang="fr">Un CTF de cybersécurité</h3><h3 lang="en">A cybersecurity CTF</h3>
+      <span class="official">Se sensibiliser à l'hygiène informatique et à la cybersécurité</span>
+      <p lang="fr">Seul, j'ai trouvé les 6 drapeaux d'un jeu de piratage scénarisé, en décembre 2025.</p>
+      <p lang="en">On my own, I found all 6 flags of a story-driven hacking game, in December 2025.</p>
+      <div class="tag-row"><span class="tag red">CTF</span><span class="tag">John the Ripper</span><span class="tag">nmap</span><span class="tag">Wireshark</span><span class="tag">Hydra</span><span class="tag">OpenSSL</span></div>
+      <p class="ac"><b lang="fr">COMPÉTENCES DU BUT ·</b><b lang="en">DEGREE SKILLS ·</b> RT1 Administrer les réseaux et l’Internet (AC11.02, AC11.04, AC11.05)</p>
+      <details class="star">
+        <summary><span lang="fr">Ma démarche (méthode STAR)</span><span lang="en">My approach (STAR method)</span></summary>
+        <dl lang="fr"><div><dt>Situation</dt><dd>Un CTF scénarisé : je travaille pour une reine fictive et je dois prendre le contrôle des machines d'un groupe de pirates, sur un réseau de test.</dd></div><div><dt>Tâche</dt><dd>Trouver les 6 drapeaux (flags) cachés, seul, avec les outils et les protocoles vus en cours.</dd></div><div><dt>Action</dt><dd><ul><li>J'ai lu un message caché dans une image (<strong>steghide</strong>, <strong>exiftool</strong>) et cassé le mot de passe d'une archive avec <strong>John the Ripper</strong>.</li><li>J'ai scanné le réseau avec <strong>nmap</strong> en capturant le trafic dans <strong>Wireshark</strong>, pour expliquer comment il trouve les machines et les ports ouverts.</li><li>J'ai forcé un accès SSH avec <strong>Hydra</strong>, déchiffré un fichier avec <strong>OpenSSL</strong> (AES-256) et exploité une faille connue (CVE-2021-4034) pour devenir administrateur de la machine.</li><li>J'ai aussi analysé un appel téléphonique sur IP qui n'était pas chiffré, et envoyé un mail à la main en parlant directement au serveur SMTP.</li></ul></dd></div><div><dt>Résultat et réflexion</dt><dd><strong>6 drapeaux sur 6.</strong> Ce que je retiens : un mot de passe faible tombe en quelques secondes avec un bon dictionnaire. Les parades existent (mots de passe longs, limite de tentatives, fail2ban) et je les applique maintenant pour Skynium.</dd></div></dl>
+        <dl lang="en"><div><dt>Situation</dt><dd>A story-driven CTF: I work for a fictional queen and must take over a hacker group's machines on a test network.</dd></div><div><dt>Task</dt><dd>Find the 6 hidden flags, on my own, with the tools and protocols seen in class.</dd></div><div><dt>Action</dt><dd><ul><li>I read a message hidden in a picture (<strong>steghide</strong>, <strong>exiftool</strong>) and cracked an archive password with <strong>John the Ripper</strong>.</li><li>I scanned the network with <strong>nmap</strong> while capturing traffic in <strong>Wireshark</strong>, to explain how it finds machines and open ports.</li><li>I brute-forced an SSH login with <strong>Hydra</strong>, decrypted a file with <strong>OpenSSL</strong> (AES-256) and used a known flaw (CVE-2021-4034) to become the machine's administrator.</li><li>I also analysed an unencrypted IP phone call, and sent an email by hand by talking straight to the SMTP server.</li></ul></dd></div><div><dt>Result and reflection</dt><dd><strong>6 flags out of 6.</strong> What I learned: a weak password falls in seconds with a good wordlist. Defences exist (long passwords, login limits, fail2ban), and I now apply them for Skynium.</dd></div></dl>
+      </details>
+      <span class="tag red sae-role" lang="fr">Seul</span>
+      <span class="tag red sae-role" lang="en">Solo</span>
+    </article>
+    <article class="sae reveal mii-card" id="sae102">
+      <img class="mii mii-bedis" src="assets/img/team/bedis.png" alt="" loading="lazy">
+      <span class="num" aria-hidden="true">02</span>
+      <span class="code">SAÉ 1.02</span>
+      <h3 lang="fr">L'analyse complète d'un réseau</h3><h3 lang="en">A full network analysis</h3>
+      <span class="official">S’initier aux réseaux informatiques</span>
+      <p lang="fr">Seul, j'ai analysé un vrai réseau : le mien, à la maison.</p>
+      <p lang="en">On my own, I analysed a real network: my own, at home.</p>
+      <div class="tag-row"><span class="tag">nmap 7.95</span><span class="tag">fping</span><span class="tag">TCP / UDP</span><span class="tag">Inkscape</span></div>
+      <p class="ac"><b lang="fr">COMPÉTENCES DU BUT ·</b><b lang="en">DEGREE SKILLS ·</b> RT1 Administrer les réseaux et l’Internet (AC11.01 à AC11.05)</p>
+      <details class="star">
+        <summary><span lang="fr">Ma démarche (méthode STAR)</span><span lang="en">My approach (STAR method)</span></summary>
+        <dl lang="fr"><div><dt>Situation</dt><dd>Comprendre un réseau existant, avec tous ses appareils.</dd></div><div><dt>Tâche</dt><dd>Trouver chaque appareil, l'identifier, lister ses services, puis rendre un schéma et un rapport.</dd></div><div><dt>Action</dt><dd><ul><li>J'ai trouvé les appareils avec <strong>fping</strong> et <strong>nmap</strong>.</li><li>J'ai relevé les adresses MAC et les fabricants, et deviné les systèmes d'exploitation.</li><li>J'ai listé les services ouverts en TCP et en UDP, et distingué le Wi-Fi de l'Ethernet grâce aux temps de réponse.</li><li>J'ai dessiné le schéma du réseau dans Inkscape.</li></ul></dd></div><div><dt>Résultat et réflexion</dt><dd><strong>26 appareils</strong> trouvés sur 254 adresses, un balayage en <strong>14,5 s</strong>, un rapport de 12 pages. Je ne publie pas le détail : c'est mon réseau personnel, et le montrer serait une faille de sécurité.</dd></div></dl>
+        <dl lang="en"><div><dt>Situation</dt><dd>Understand an existing network, with all its devices.</dd></div><div><dt>Task</dt><dd>Find each device, identify it, list its services, then deliver a diagram and a report.</dd></div><div><dt>Action</dt><dd><ul><li>I found the devices with <strong>fping</strong> and <strong>nmap</strong>.</li><li>I noted MAC addresses and vendors, and guessed the operating systems.</li><li>I listed open TCP and UDP services, and told Wi-Fi from Ethernet using response times.</li><li>I drew the network diagram in Inkscape.</li></ul></dd></div><div><dt>Result and reflection</dt><dd><strong>26 devices</strong> found out of 254 addresses, a <strong>14.5 s</strong> sweep, a 12-page report. I don't publish the details: it's my home network, and showing it would be a security hole.</dd></div></dl>
+      </details>
+      <span class="tag red sae-role" lang="fr">Seul</span>
+      <span class="tag red sae-role" lang="en">Solo</span>
+    </article>
+    <article class="sae reveal" id="sae103">
+      <span class="num" aria-hidden="true">03</span>
+      <span class="code">SAÉ 1.03 · NaturaLink</span>
+      <h3 lang="fr">Une caméra IP pour observer la faune</h3><h3 lang="en">An IP camera to watch wildlife</h3>
+      <span class="official">Découvrir un dispositif de transmission</span>
+      <p lang="fr">En équipe, nous avons conçu NaturaLink, une station qui filme les animaux en ville.</p>
+      <p lang="en">As a team, we designed NaturaLink, a station that films urban wildlife.</p>
+      <div class="tag-row"><span class="tag" lang="fr">Caméra IP</span><span class="tag" lang="en">IP camera</span><span class="tag">Green IT</span><span class="tag" lang="fr">Détection de mouvement</span><span class="tag" lang="en">Motion detection</span></div>
+      <p class="ac"><b lang="fr">COMPÉTENCES DU BUT ·</b><b lang="en">DEGREE SKILLS ·</b> RT2 Connecter les entreprises et les usagers (AC12.01, AC12.03, AC12.05)</p>
+      <details class="star">
+        <summary><span lang="fr">Ma démarche (méthode STAR)</span><span lang="en">My approach (STAR method)</span></summary>
+        <dl lang="fr"><div><dt>Situation</dt><dd>La partie théorique de la SAÉ : imaginer un système complet autour d'une caméra IP. La pratique sur une vraie caméra IP est venue ensuite, en TP.</dd></div><div><dt>Tâche</dt><dd>Dans une équipe de 4, je m'occupais de la détection : comment repérer un animal dans l'image.</dd></div><div><dt>Action</dt><dd><ul><li>J'ai prévu un <strong>fond qui s'adapte</strong> à la lumière qui change dehors.</li><li>J'ai proposé deux niveaux pour économiser l'énergie : une image légère en veille, une image de qualité quand quelque chose bouge.</li><li>J'ai séparé le bruit (vent, pluie) des vrais passages d'animaux.</li><li>J'ai ajouté une règle éthique : si un humain passe, son visage est flouté ou la séquence supprimée.</li></ul></dd></div><div><dt>Résultat et réflexion</dt><dd>Un dossier de conception complet. Ce que je retiens : réfléchir à l'énergie et à la vie privée dès le départ, pas à la fin.</dd></div></dl>
+        <dl lang="en"><div><dt>Situation</dt><dd>The theory part of the SAÉ: imagine a full system around an IP camera. Hands-on work on a real IP camera came later, in lab classes.</dd></div><div><dt>Task</dt><dd>In a team of 4, I handled detection: how to spot an animal in the picture.</dd></div><div><dt>Action</dt><dd><ul><li>I planned a <strong>background that adapts</strong> to changing outdoor light.</li><li>I suggested two levels to save energy: a light picture on standby, a high-quality one when something moves.</li><li>I separated noise (wind, rain) from real animal sightings.</li><li>I added an ethical rule: if a person walks by, their face is blurred or the clip deleted.</li></ul></dd></div><div><dt>Result and reflection</dt><dd>A full design file. What I learned: think about energy and privacy from the start, not at the end.</dd></div></dl>
+      </details>
+      <span class="tag red sae-role" lang="fr">Mon rôle : la détection · équipe de 4</span>
+      <span class="tag red sae-role" lang="en">My role: detection · team of 4</span>
+    </article>
+    <article class="sae reveal" id="sae104">
+      <span class="num" aria-hidden="true">04</span>
+      <span class="code">SAÉ 1.04</span>
+      <h3 lang="fr">Créer mon site : ce portfolio</h3><h3 lang="en">Building my website: this portfolio</h3>
+      <span class="official">Se présenter sur Internet</span>
+      <p lang="fr">Seul, j'ai créé ce site pour me présenter. Vous êtes dessus.</p>
+      <p lang="en">On my own, I built this website to introduce myself. You're on it.</p>
+      <div class="tag-row"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">FR / EN</span><span class="tag">RGAA</span></div>
+      <p class="ac"><b lang="fr">COMPÉTENCES DU BUT ·</b><b lang="en">DEGREE SKILLS ·</b> RT3 Créer des outils et des applications informatiques pour les R&amp;T (AC13.01, AC13.04)</p>
+      <details class="star">
+        <summary><span lang="fr">Ma démarche (méthode STAR)</span><span lang="en">My approach (STAR method)</span></summary>
+        <dl lang="fr"><div><dt>Situation</dt><dd>Se présenter sur Internet avec ses propres pages web.</dd></div><div><dt>Tâche</dt><dd>Créer un site personnel qui me ressemble et qui présente mon parcours.</dd></div><div><dt>Action</dt><dd><ul><li>J'ai écrit le site moi-même en HTML, CSS et JavaScript, sans outil tout fait.</li><li>Je l'ai fait en français et en anglais, avec un thème inspiré de l'Eurovision.</li><li>En 2e année, je l'ai simplifié et rendu plus accessible : contrastes, navigation au clavier, explications des mots techniques.</li></ul></dd></div><div><dt>Résultat et réflexion</dt><dd>Ce portfolio, que je fais évoluer chaque année. Je fais tout pour qu'il me ressemble : la musique, l'Eurovision, Skynium.</dd></div></dl>
+        <dl lang="en"><div><dt>Situation</dt><dd>Introduce yourself on the internet with your own web pages.</dd></div><div><dt>Task</dt><dd>Build a personal website that feels like me and presents my journey.</dd></div><div><dt>Action</dt><dd><ul><li>I wrote the site myself in HTML, CSS and JavaScript, without a ready-made tool.</li><li>I made it in French and English, with a Eurovision-inspired theme.</li><li>In second year, I simplified it and made it more accessible: contrast, keyboard navigation, plain explanations of technical words.</li></ul></dd></div><div><dt>Result and reflection</dt><dd>This portfolio, which I improve every year. I do everything to make it feel like me: music, Eurovision, Skynium.</dd></div></dl>
+      </details>
+      <span class="tag red sae-role" lang="fr">Seul</span>
+      <span class="tag red sae-role" lang="en">Solo</span>
+    </article>
+    <article class="sae reveal mii-card" id="sae203">
+      <img class="mii mii-helina" src="assets/img/team/helina.png" alt="" loading="lazy">
+      <span class="num" aria-hidden="true">05</span>
+      <span class="code">SAÉ 2.03</span>
+      <h3 lang="fr">Un agrégateur d’alertes RSS</h3><h3 lang="en">An RSS alert aggregator</h3>
+      <span class="official">Mettre en place une solution informatique pour l’entreprise</span>
+      <p lang="fr">Seul, j'ai écrit un programme Python qui rassemble les alertes de plusieurs serveurs sur une seule page.</p>
+      <p lang="en">On my own, I wrote a Python program that gathers alerts from several servers on one page.</p>
+      <div class="tag-row"><span class="tag">Python</span><span class="tag">RSS</span><span class="tag">YAML</span><span class="tag">HTML</span></div>
+      <p class="ac"><b lang="fr">COMPÉTENCES DU BUT ·</b><b lang="en">DEGREE SKILLS ·</b> RT3 Créer des outils et des applications informatiques pour les R&amp;T (AC13.01 à AC13.04)</p>
+      <details class="star">
+        <summary><span lang="fr">Ma démarche (méthode STAR)</span><span lang="en">My approach (STAR method)</span></summary>
+        <dl lang="fr"><div><dt>Situation</dt><dd>Dans une entreprise, chaque serveur publie ses alertes dans un flux RSS. Les lire une par une prend trop de temps.</dd></div><div><dt>Tâche</dt><dd>Écrire un agrégateur : un programme qui récupère tous les flux et affiche toutes les alertes sur une seule page web.</dd></div><div><dt>Action</dt><dd><ul><li>Le programme lit un fichier de configuration (<strong>YAML</strong>) : la liste des serveurs, où écrire la page, l'ordre de tri.</li><li>Il télécharge chaque flux et ignore les serveurs qui ne répondent pas, sans planter.</li><li>Il trie les alertes par date ou par gravité (critique, majeure, mineure), avec un tri que j'ai écrit moi-même.</li><li>Il génère une page HTML avec une couleur par niveau de gravité. Des vérifications (<code>assert</code>) contrôlent chaque étape.</li></ul></dd></div><div><dt>Résultat et réflexion</dt><dd><strong>Ça marche</strong> : la page se remplit toute seule avec les alertes de tous les serveurs. Ce que je retiens : découper un programme en petites fonctions et vérifier chaque étape rend les erreurs faciles à trouver.</dd></div></dl>
+        <dl lang="en"><div><dt>Situation</dt><dd>In a company, each server publishes its alerts in an RSS feed. Reading them one by one takes too long.</dd></div><div><dt>Task</dt><dd>Write an aggregator: a program that fetches every feed and shows all alerts on a single web page.</dd></div><div><dt>Action</dt><dd><ul><li>The program reads a configuration file (<strong>YAML</strong>): the server list, where to write the page, the sort order.</li><li>It downloads each feed and skips servers that don't answer, without crashing.</li><li>It sorts alerts by date or by severity (critical, major, minor), with a sort I wrote myself.</li><li>It generates an HTML page with one colour per severity level. Checks (<code>assert</code>) control each step.</li></ul></dd></div><div><dt>Result and reflection</dt><dd><strong>It works</strong>: the page fills itself with alerts from every server. What I learned: splitting a program into small functions and checking each step makes errors easy to find.</dd></div></dl>
+      </details>
+      <span class="tag red sae-role" lang="fr">Seul</span>
+      <span class="tag red sae-role" lang="en">Solo</span>
+    </article>
+    <article class="sae reveal" id="sae204">
+      <span class="num" aria-hidden="true">06</span>
+      <span class="code">SAÉ 2.04</span>
+      <h3 lang="fr">Une sonde météo connectée</h3><h3 lang="en">A connected weather probe</h3>
+      <span class="official">Projet intégratif</span>
+      <p lang="fr">En équipe de 4, nous avons relié une sonde de capteurs à des tableaux de bord en ligne.</p>
+      <p lang="en">In a team of 4, we linked a sensor probe to online dashboards.</p>
+      <div class="tag-row"><span class="tag">STM32 WB55</span><span class="tag">BLE</span><span class="tag">Raspberry Pi</span><span class="tag">MQTT</span><span class="tag">Grafana</span></div>
+      <p class="ac"><b lang="fr">COMPÉTENCES DU BUT ·</b><b lang="en">DEGREE SKILLS ·</b> RT1, RT2 et RT3 : ce projet mobilise toutes les compétences de 1re année</p>
+      <details class="star">
+        <summary><span lang="fr">Ma démarche (méthode STAR)</span><span lang="en">My approach (STAR method)</span></summary>
+        <dl lang="fr"><div><dt>Situation</dt><dd>Le projet qui réunit tout ce qu'on a appris en 1re année : réseau, transmission et programmation.</dd></div><div><dt>Tâche</dt><dd>Faire voyager les mesures d'une sonde jusqu'à des tableaux de bord. Je m'occupais de l'infrastructure et du stockage.</dd></div><div><dt>Action</dt><dd><ul><li>La sonde (carte <strong>STM32 WB55</strong>, 5 capteurs) envoie ses mesures en <strong>Bluetooth Low Energy</strong> à un <strong>Raspberry Pi</strong>.</li><li>Le Raspberry Pi les publie avec <strong>MQTT</strong> (Mosquitto), puis un pont les envoie vers un serveur en ligne (VPS).</li><li>Les données sont rangées dans <strong>MariaDB</strong> et <strong>InfluxDB</strong>, puis affichées dans <strong>Grafana</strong> et sur un écran M5Stack.</li><li>Les scripts sont en Python (paho-mqtt, bleak).</li></ul></dd></div><div><dt>Résultat et réflexion</dt><dd><strong>Toutes les machines communiquaient entre elles</strong>, de la sonde jusqu'aux tableaux de bord. Ce que je retiens : on peut faire tourner plusieurs systèmes de gestion de données sur plusieurs ordinateurs, et les réunir dans Grafana, à condition de bien configurer chaque appareil.</dd></div></dl>
+        <dl lang="en"><div><dt>Situation</dt><dd>The project that brings together everything from first year: networking, transmission and programming.</dd></div><div><dt>Task</dt><dd>Carry a probe's measurements all the way to dashboards. I handled the infrastructure and storage.</dd></div><div><dt>Action</dt><dd><ul><li>The probe (<strong>STM32 WB55</strong> board, 5 sensors) sends its readings over <strong>Bluetooth Low Energy</strong> to a <strong>Raspberry Pi</strong>.</li><li>The Raspberry Pi publishes them with <strong>MQTT</strong> (Mosquitto), then a bridge forwards them to an online server (VPS).</li><li>The data is stored in <strong>MariaDB</strong> and <strong>InfluxDB</strong>, then shown in <strong>Grafana</strong> and on an M5Stack screen.</li><li>The scripts are in Python (paho-mqtt, bleak).</li></ul></dd></div><div><dt>Result and reflection</dt><dd><strong>Every machine could talk to the others</strong>, from the probe to the dashboards. What I learned: you can run several data management systems across several computers and bring them together in Grafana, as long as each device is configured properly.</dd></div></dl>
+      </details>
+      <span class="tag red sae-role" lang="fr">Mon rôle : infrastructure et stockage · équipe de 4</span>
+      <span class="tag red sae-role" lang="en">My role: infrastructure and storage · team of 4</span>
+    </article>
+  </div>
+  <aside class="explain e-blue" aria-label="Explications des mots techniques">
+    <p class="ex-t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V16h8v-1.3A7 7 0 0 0 12 2z"/></svg><span lang="fr">En clair</span><span lang="en">In plain words</span></p>
+    <dl lang="fr">
+      <div><dt>CTF</dt><dd>« Capture The Flag » : un jeu où l'on cherche des failles pour trouver des codes cachés, les drapeaux.</dd></div>
+      <div><dt>nmap</dt><dd>un logiciel qui liste les appareils d'un réseau et les services qu'ils proposent.</dd></div>
+      <div><dt>Adresse MAC</dt><dd>l'identifiant unique de la carte réseau d'un appareil.</dd></div>
+      <div><dt>RSS</dt><dd>un format qui publie automatiquement les nouvelles informations d'un site ou d'un serveur.</dd></div>
+      <div><dt>BLE et MQTT</dt><dd>le BLE est un Bluetooth qui consomme très peu ; MQTT est une façon légère d'envoyer des messages entre objets connectés.</dd></div>
+      <div><dt>AC</dt><dd>« apprentissage critique » : un savoir-faire précis que le programme du BUT demande de maîtriser.</dd></div>
+    </dl>
+    <dl lang="en">
+      <div><dt>CTF</dt><dd>"Capture The Flag": a game where you look for security holes to find hidden codes, the flags.</dd></div>
+      <div><dt>nmap</dt><dd>a tool that lists the devices on a network and the services they offer.</dd></div>
+      <div><dt>Adresse MAC</dt><dd>the unique ID of a device's network card.</dd></div>
+      <div><dt>RSS</dt><dd>a format that automatically publishes new information from a site or a server.</dd></div>
+      <div><dt>BLE et MQTT</dt><dd>BLE is a low-power Bluetooth; MQTT is a lightweight way to send messages between connected devices.</dd></div>
+      <div><dt>AC</dt><dd>"critical learning": a specific skill the degree requires you to master.</dd></div>
+    </dl>
+  </aside>
+
+  <h2 class="kicker reveal sae-year" lang="fr">2e année · avec la team HUBJ-R</h2><h2 class="kicker reveal sae-year" lang="en">Second year · with team HUBJ-R</h2>
+  <div class="sae-grid sae-grid-s3">
+    <article class="sae reveal mii-card" id="r315">
+      <img class="mii mii-rayane" src="assets/img/team/rayane.png" alt="" loading="lazy">
+      <span class="num" aria-hidden="true">07</span>
+      <span class="code">R3.15 · Data Center</span>
+      <h3 lang="fr">Une salle Data Center Tier II</h3><h3 lang="en">A Tier II data centre room</h3>
+      <span class="official">Gestion de projet 2 : utiliser les méthodes de gestion de projet</span>
+      <p lang="fr">J'ai dirigé une équipe de 4 pour répondre à un appel d'offres : une salle serveurs à 100 000 € HT.</p>
+      <p lang="en">I led a team of 4 to answer a call for tenders: a server room for €100,000.</p>
+      <div class="tag-row"><span class="tag red" lang="fr">Gestion de projet</span><span class="tag red" lang="en">Project management</span><span class="tag">Tier II · N+1</span><span class="tag">Gantt</span><span class="tag">PUE</span></div>
+      <p class="ac"><b lang="fr">COMPÉTENCES DU BUT ·</b><b lang="en">DEGREE SKILLS ·</b> RT1 (AC21.06 travailler en équipe), RT2 (AC22.05 questionner un cahier des charges), RT3 (AC23.02)</p>
+      <details class="star">
+        <summary><span lang="fr">Ma démarche (méthode STAR)</span><span lang="en">My approach (STAR method)</span></summary>
+        <dl lang="fr"><div><dt>Situation</dt><dd>Un appel d'offres fictif : créer une salle Data Center Tier II dans deux salles de l'IUT, avec un budget de 100 000 € HT. Notre société fictive : HUBJ-R Building.</dd></div><div><dt>Tâche</dt><dd>Chef de projet : organiser l'équipe, le planning et les livrables, et rendre le tout dans les délais.</dd></div><div><dt>Action</dt><dd><ul><li>J'ai fait la carte mentale et le <strong>diagramme de Gantt</strong>, et réparti les rôles.</li><li>J'ai suivi les 15 tâches de l'équipe sur HUBJ Teams, notre outil de travail.</li><li>J'ai posé les questions au client pour lever les doutes du cahier des charges (site, hauteur, budget).</li><li>J'ai rassemblé le rapport, les plans, le devis et le plan de maintenance.</li></ul></dd></div><div><dt>Résultat et réflexion</dt><dd>Rendu le 06/10/2026, oral le 07/10/2026 : <strong>15 tâches sur 15 terminées</strong>, aucune en retard, et une offre à <strong>105 689 € HT</strong>, avec un dépassement de 5,7 % expliqué au client. J'ai aimé ce projet : il colle vraiment à notre BUT, entre réseau, énergie, sécurité et travail d'équipe.</dd></div></dl>
+        <dl lang="en"><div><dt>Situation</dt><dd>A fictional call for tenders: build a Tier II data centre in two IUT rooms, with a €100,000 budget. Our fictional company: HUBJ-R Building.</dd></div><div><dt>Task</dt><dd>Project manager: organise the team, the schedule and the deliverables, and hand everything in on time.</dd></div><div><dt>Action</dt><dd><ul><li>I made the mind map and the <strong>Gantt chart</strong>, and shared out the roles.</li><li>I tracked the team's 15 tasks on HUBJ Teams, our work tool.</li><li>I asked the client questions to clear up doubts in the specifications (site, height, budget).</li><li>I put together the report, plans, quote and maintenance plan.</li></ul></dd></div><div><dt>Result and reflection</dt><dd>Handed in on 06/10/2026, oral on 07/10/2026: <strong>15 of 15 tasks done</strong>, none late, and an offer at <strong>€105,689</strong>, with a 5.7% overrun explained to the client. I enjoyed this project: it truly fits our degree, combining networking, power, security and teamwork.</dd></div></dl>
+      </details>
+      <span class="tag red sae-role" lang="fr">Mon rôle : chef de projet · équipe de 4</span>
+      <span class="tag red sae-role" lang="en">My role: project manager · team of 4</span>
+    </article>
+    <article class="sae reveal" id="sae301">
+      <span class="num" aria-hidden="true">08</span>
+      <span class="code">SAÉ 3.01 · Jarvis</span>
+      <h3 lang="fr">Un escape game à 4 transmissions</h3><h3 lang="en">An escape game with 4 transmissions</h3>
+      <span class="official">Mettre en œuvre un système de transmission</span>
+      <p lang="fr">En équipe de 4, nous créons un escape game pour les 1re année : chaque épreuve utilise une transmission différente.</p>
+      <p lang="en">In a team of 4, we are building an escape game for first-years: each challenge uses a different transmission.</p>
+      <div class="tag-row"><span class="tag">Wi-Fi WPA2</span><span class="tag">John the Ripper</span><span class="tag">BLE</span><span class="tag">FM · SSTV</span><span class="tag soon" lang="fr">En cours</span><span class="tag soon" lang="en">In progress</span></div>
+      <p class="ac"><b lang="fr">COMPÉTENCES DU BUT ·</b><b lang="en">DEGREE SKILLS ·</b> RT2 Connecter les entreprises et les usagers (AC22.01, AC22.05)</p>
+      <details class="star">
+        <summary><span lang="fr">Ma démarche (méthode STAR)</span><span lang="en">My approach (STAR method)</span></summary>
+        <dl lang="fr"><div><dt>Situation</dt><dd>Jarvis, une IA, s'est échappée. Les joueurs l'arrêtent en 4 épreuves : Bluetooth, Wi-Fi, radio FM et ultrasons. Uniquement des logiciels libres.</dd></div><div><dt>Tâche</dt><dd>Créer l'épreuve Wi-Fi et l'application qui suit la partie.</dd></div><div><dt>Action</dt><dd><ul><li>Mon épreuve : casser le mot de passe <strong>WPA2</strong> d'un point d'accès avec <strong>John the Ripper</strong>, puis décoder un message en hexadécimal.</li><li>L'application de suivi : les temps, les points, l'écran de Jarvis qui grossit, et un bouton RESET entre deux groupes.</li><li>Nous avons adapté le projet aux retours du professeur : liste du matériel, logiciels libres (sans Chrome).</li></ul></dd></div><div><dt>Résultat et réflexion</dt><dd>Soutenance du scénario passée et matériel validé en novembre 2026. Le jeu aura lieu avec les 1re année en janvier 2027.</dd></div></dl>
+        <dl lang="en"><div><dt>Situation</dt><dd>Jarvis, an AI, has escaped. Players stop it in 4 challenges: Bluetooth, Wi-Fi, FM radio and ultrasound. Free software only.</dd></div><div><dt>Task</dt><dd>Build the Wi-Fi challenge and the app that tracks the game.</dd></div><div><dt>Action</dt><dd><ul><li>My challenge: cracking an access point's <strong>WPA2</strong> password with <strong>John the Ripper</strong>, then decoding a hexadecimal message.</li><li>The tracking app: times, points, the growing Jarvis screen, and a RESET button between groups.</li><li>We adapted the project to the teacher's feedback: equipment list, free software (no Chrome).</li></ul></dd></div><div><dt>Result and reflection</dt><dd>Scenario presentation passed and equipment approved in November 2026. The game takes place with first-years in January 2027.</dd></div></dl>
+      </details>
+      <span class="tag red sae-role" lang="fr">Mon rôle : épreuve Wi-Fi et application de suivi · équipe de 4</span>
+      <span class="tag red sae-role" lang="en">My role: Wi-Fi challenge and tracking app · team of 4</span>
+    </article>
+    <article class="sae reveal" id="sae302">
+      <span class="num" aria-hidden="true">09</span>
+      <span class="code">SAÉ 3.02</span>
+      <h3 lang="fr">Une application de statistiques disque</h3><h3 lang="en">A disk-usage statistics app</h3>
+      <span class="official">Développer des applications communicantes</span>
+      <p lang="fr">En binôme avec Rayane, nous créons une application web qui surveille l'espace disque de plusieurs serveurs.</p>
+      <p lang="en">Paired with Rayane, we are building a web app that monitors disk space on several servers.</p>
+      <div class="tag-row"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">SQLAlchemy</span><span class="tag">SSH</span><span class="tag soon" lang="fr">En cours</span><span class="tag soon" lang="en">In progress</span></div>
+      <p class="ac"><b lang="fr">COMPÉTENCES DU BUT ·</b><b lang="en">DEGREE SKILLS ·</b> RT3 (AC23.02 à AC23.05), RT2 (AC22.05), RT1 (AC21.06)</p>
+      <details class="star">
+        <summary><span lang="fr">Ma démarche (méthode STAR)</span><span lang="en">My approach (STAR method)</span></summary>
+        <dl lang="fr"><div><dt>Situation</dt><dd>Un administrateur doit savoir quand les disques de ses serveurs Linux se remplissent, sans se connecter à chacun.</dd></div><div><dt>Tâche</dt><dd>Créer l'application web et la base de données. Rayane s'occupe de la collecte des données et de l'installation.</dd></div><div><dt>Action</dt><dd><ul><li>Nous avons écrit un cahier des charges de <strong>30 exigences</strong> et <strong>14 garde-fous</strong>, par exemple : on ne peut pas supprimer le dernier administrateur.</li><li>L'application est en <strong>Flask</strong>, avec une base de données SQLAlchemy et des droits vérifiés sur chaque page.</li><li>La collecte passe par <strong>SSH</strong>, avec un compte et une clé réservés à cet usage.</li></ul></dd></div><div><dt>Résultat et réflexion</dt><dd>En cours : rendu prévu mi-janvier 2027.</dd></div></dl>
+        <dl lang="en"><div><dt>Situation</dt><dd>An administrator needs to know when their Linux servers' disks fill up, without logging into each one.</dd></div><div><dt>Task</dt><dd>Build the web app and the database. Rayane handles data collection and installation.</dd></div><div><dt>Action</dt><dd><ul><li>We wrote specifications with <strong>30 requirements</strong> and <strong>14 safeguards</strong>, for example: you can't delete the last administrator.</li><li>The app uses <strong>Flask</strong>, with an SQLAlchemy database and permissions checked on every page.</li><li>Collection goes through <strong>SSH</strong>, with an account and a key reserved for it.</li></ul></dd></div><div><dt>Result and reflection</dt><dd>In progress: due mid-January 2027.</dd></div></dl>
+      </details>
+      <span class="tag red sae-role" lang="fr">Mon rôle : site web et base de données · binôme avec Rayane</span>
+      <span class="tag red sae-role" lang="en">My role: website and database · paired with Rayane</span>
+    </article>
+  </div>
+  <aside class="explain e-purple" aria-label="Explications des mots techniques">
+    <p class="ex-t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V16h8v-1.3A7 7 0 0 0 12 2z"/></svg><span lang="fr">En clair</span><span lang="en">In plain words</span></p>
+    <dl lang="fr">
+      <div><dt>Tier II, N+1</dt><dd>un niveau de fiabilité : chaque équipement important a un équipement de secours.</dd></div>
+      <div><dt>PUE</dt><dd>un indicateur qui dit si un data center gaspille de l'énergie (plus il est proche de 1, mieux c'est).</dd></div>
+      <div><dt>Gantt</dt><dd>un planning en barres qui montre qui fait quoi, et quand.</dd></div>
+      <div><dt>WPA2</dt><dd>la protection par mot de passe d'un réseau Wi-Fi.</dd></div>
+      <div><dt>Flask et SSH</dt><dd>Flask sert à créer des sites web en Python ; SSH est une connexion sécurisée pour piloter un serveur à distance.</dd></div>
+    </dl>
+    <dl lang="en">
+      <div><dt>Tier II, N+1</dt><dd>a reliability level: every key piece of equipment has a backup.</dd></div>
+      <div><dt>PUE</dt><dd>a measure of how much energy a data centre wastes (the closer to 1, the better).</dd></div>
+      <div><dt>Gantt</dt><dd>a bar chart schedule showing who does what, and when.</dd></div>
+      <div><dt>WPA2</dt><dd>the password protection of a Wi-Fi network.</dd></div>
+      <div><dt>Flask et SSH</dt><dd>Flask builds websites in Python; SSH is a secure connection to control a server remotely.</dd></div>
+    </dl>
+  </aside>
+
+  <!-- TEAM HUBJ -->
+  <section class="hubj reveal">
+    <img class="mii-jonathan" src="assets/img/team/jonathan.png" alt="" loading="lazy">
+    <div class="hubj-grid">
+      <div class="hubj-body">
+        <div class="initials" aria-hidden="true"><span>H</span><span>U</span><span>B</span><span>J</span><span>R</span></div>
+        <span class="kicker" lang="fr">La team · SAÉ de groupe</span>
+        <span class="kicker" lang="en">The team · Group SAÉ</span>
+        <h2 lang="fr">Team <span class="grad-text">HUBJ-R</span></h2>
+        <h2 lang="en">Team <span class="grad-text">HUBJ-R</span></h2>
+        <p lang="fr"><strong>Hélina, Unsal, Bédis &amp; Jonathan</strong> : la team HUBJ est née en 1re année, et nous y avons mené ensemble toutes nos SAÉ de groupe. En 2e année, <strong>Rayane</strong> nous a rejoints : HUBJ devient <strong>HUBJ-R</strong>, avec le R de Rayane. Au-delà des projets, une véritable complicité s'est installée : ils sont devenus comme une nouvelle famille, et je me sens pleinement à ma place à leurs côtés.</p>
+        <p lang="en"><strong>Hélina, Unsal, Bédis &amp; Jonathan</strong>: team HUBJ was born in first year, and we carried out all of our group SAÉ together. In second year, <strong>Rayane</strong> joined us: HUBJ became <strong>HUBJ-R</strong>, with the R for Rayane. Beyond the projects, a genuine bond has formed: they have become like a new family, and I feel completely at home by their side.</p>
+        <div class="hubj-names">
+          <span class="tag red">Hélina</span><span class="tag red">Unsal</span><span class="tag red">Bédis</span><span class="tag red">Jonathan</span><span class="tag red">Rayane</span>
+        </div>
+      </div>
+      <div class="hubj-photos">
+      <figure class="hubj-frame">
+        <span aria-hidden="true" class="pin pin-tl"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.9-10-9.6C.3 8 1.8 4.6 5.2 4.1 7.5 3.8 9.6 5 12 7.4 14.4 5 16.5 3.8 18.8 4.1c3.4.5 4.9 3.9 3.2 7.3C19.5 16.1 12 21 12 21z"/></svg></span>
+        <span aria-hidden="true" class="pin pin-tr"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.9-10-9.6C.3 8 1.8 4.6 5.2 4.1 7.5 3.8 9.6 5 12 7.4 14.4 5 16.5 3.8 18.8 4.1c3.4.5 4.9 3.9 3.2 7.3C19.5 16.1 12 21 12 21z"/></svg></span>
+        <span aria-hidden="true" class="pin pin-bl"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.9-10-9.6C.3 8 1.8 4.6 5.2 4.1 7.5 3.8 9.6 5 12 7.4 14.4 5 16.5 3.8 18.8 4.1c3.4.5 4.9 3.9 3.2 7.3C19.5 16.1 12 21 12 21z"/></svg></span>
+        <span aria-hidden="true" class="pin pin-br"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.9-10-9.6C.3 8 1.8 4.6 5.2 4.1 7.5 3.8 9.6 5 12 7.4 14.4 5 16.5 3.8 18.8 4.1c3.4.5 4.9 3.9 3.2 7.3C19.5 16.1 12 21 12 21z"/></svg></span>
+        <img src="assets/img/team/all3.jpg" alt="Les Mii de la team HUBJ : Hélina, Unsal, Bédis et Jonathan, dans Tomodachi Life" loading="lazy">
+        <figcaption lang="fr">La team HUBJ en 1re année · United By Music, et par l'amitié ♥</figcaption>
+        <figcaption lang="en">Team HUBJ in first year · United By Music, and by friendship ♥</figcaption>
+      </figure>
+      <figure class="hubj-frame hubj-frame-2">
+        <span aria-hidden="true" class="pin pin-tl"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.9-10-9.6C.3 8 1.8 4.6 5.2 4.1 7.5 3.8 9.6 5 12 7.4 14.4 5 16.5 3.8 18.8 4.1c3.4.5 4.9 3.9 3.2 7.3C19.5 16.1 12 21 12 21z"/></svg></span>
+        <span aria-hidden="true" class="pin pin-tr"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.9-10-9.6C.3 8 1.8 4.6 5.2 4.1 7.5 3.8 9.6 5 12 7.4 14.4 5 16.5 3.8 18.8 4.1c3.4.5 4.9 3.9 3.2 7.3C19.5 16.1 12 21 12 21z"/></svg></span>
+        <span aria-hidden="true" class="pin pin-bl"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.9-10-9.6C.3 8 1.8 4.6 5.2 4.1 7.5 3.8 9.6 5 12 7.4 14.4 5 16.5 3.8 18.8 4.1c3.4.5 4.9 3.9 3.2 7.3C19.5 16.1 12 21 12 21z"/></svg></span>
+        <span aria-hidden="true" class="pin pin-br"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.9-10-9.6C.3 8 1.8 4.6 5.2 4.1 7.5 3.8 9.6 5 12 7.4 14.4 5 16.5 3.8 18.8 4.1c3.4.5 4.9 3.9 3.2 7.3C19.5 16.1 12 21 12 21z"/></svg></span>
+        <img src="assets/img/team/all-hubjr.jpg" alt="Les Mii de la team HUBJ-R, Rayane, Unsal, Bédis et Jonathan, devant un sapin de Noël, dans Tomodachi Life" loading="lazy">
+        <figcaption lang="fr">La team HUBJ-R en 2e année, avec Rayane ♥</figcaption>
+        <figcaption lang="en">Team HUBJ-R in second year, with Rayane ♥</figcaption>
+      </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKYNIUM HUBJ-R - PROJECTS -->
   <div class="hubjp reveal">
     <div class="hubjp-head">
       <span class="hubjp-badge">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 7l8-4 8 4-8 4-8-4z"/><path d="M4 7v6l8 4 8-4V7"/><path d="M12 11v6"/></svg>
-        Skynium HUBJ - Projects
+        Skynium HUBJ-R - Projects
       </span>
-      <h3 lang="fr">Nos projets de groupe HUBJ, en détail</h3>
-      <h3 lang="en">Our HUBJ team projects, in detail</h3>
-      <p lang="fr">Les projets menés en équipe <strong>HUBJ</strong> sont documentés en profondeur sur <strong>Skynium HUBJ - Projects</strong>. Retrouvez-y le détail technique complet&nbsp;:</p>
-      <p lang="en">The projects carried out by <strong>team HUBJ</strong> are documented in depth on <strong>Skynium HUBJ - Projects</strong>. Find the full technical detail there:</p>
+      <h2 lang="fr">Nos projets de groupe HUBJ-R, en détail</h2>
+      <h2 lang="en">Our HUBJ-R team projects, in detail</h2>
+      <p lang="fr">Les projets menés en équipe <strong>HUBJ-R</strong> sont documentés en profondeur sur <strong>Skynium HUBJ-R - Projects</strong>. Retrouvez-y le détail technique complet&nbsp;:</p>
+      <p lang="en">The projects carried out by <strong>team HUBJ-R</strong> are documented in depth on <strong>Skynium HUBJ-R - Projects</strong>. Find the full technical detail there:</p>
     </div>
     <div class="hubjp-links">
+      <a class="hubjp-card" href="https://projects.hubj.academy.skynium.fr/data-center.html" target="_blank" rel="noopener">
+        <span class="hubjp-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="7" rx="1.5"/><rect x="3" y="14" width="18" height="7" rx="1.5"/><path d="M7 6.5h.01M7 17.5h.01M11 6.5h6M11 17.5h6"/></svg></span>
+        <span class="hubjp-txt"><b>Data Center Tier II</b><span lang="fr">SAÉ R315 · HUBJ-R Building</span><span lang="en">SAÉ R315 · HUBJ-R Building</span></span>
+        <span class="hubjp-go">↗</span>
+      </a>
       <a class="hubjp-card" href="https://projects.hubj.academy.skynium.fr/sonde-meteo.html" target="_blank" rel="noopener">
         <span class="hubjp-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v2M5 12H3m18 0h-2M7 7L5.5 5.5M17 7l1.5-1.5"/><circle cx="12" cy="13" r="4"/><path d="M12 17v4"/></svg></span>
         <span class="hubjp-txt"><b>Sonde météo</b><span lang="fr">SAÉ 2.04 · Chaîne IoT &amp; capteurs</span><span lang="en">SAÉ 2.04 · IoT pipeline &amp; sensors</span></span>
@@ -328,8 +475,8 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6"/></svg>
         Skynium ECOGREEN
       </span>
-      <h3 lang="fr">Mon projet à impact, publié en détail</h3>
-      <h3 lang="en">My impact project, published in detail</h3>
+      <h2 lang="fr">Mon projet à impact, publié en détail</h2>
+      <h2 lang="en">My impact project, published in detail</h2>
       <p lang="fr">Mon projet à dimension responsable est documenté en profondeur sur <strong>Skynium ECOGREEN</strong>, le pôle numérique responsable de Skynium. Retrouvez-y le détail complet&nbsp;:</p>
       <p lang="en">My responsible-impact project is documented in depth on <strong>Skynium ECOGREEN</strong>, Skynium's responsible-tech division. Find the full detail there:</p>
     </div>

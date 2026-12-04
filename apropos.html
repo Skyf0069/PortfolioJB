@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr" data-lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jonathan BALBAS · À propos</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon/favicon.svg">
+<link rel="icon" type="image/png" href="assets/favicon/favicon-96x96.png" sizes="96x96">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Newsreader:ital,wght@1,400;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  .act{max-width:780px;}
+  .act p{font-size:clamp(1.02rem,1.6vw,1.15rem);}
+  .equation{display:flex;flex-wrap:wrap;align-items:stretch;justify-content:center;gap:18px;margin:18px auto 0;max-width:920px;}
+  .eq-card{flex:1 1 200px;min-width:180px;background:linear-gradient(160deg,var(--panel),var(--black-2));border:1px solid var(--line);border-radius:var(--radius-lg);padding:26px 22px;text-align:center;}
+  .eq-ic{width:42px;height:42px;margin:0 auto 14px;color:var(--red-bright);}
+  .eq-card h3{font-size:1.15rem;margin-bottom:.35em;}
+  .eq-card p{font-size:.93rem;margin:0;line-height:1.55;}
+  .eq-op{display:flex;align-items:center;justify-content:center;font-family:var(--font-head);font-weight:700;font-size:2rem;color:var(--red);flex:0 0 auto;}
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+  .gallery a{position:relative;overflow:hidden;border-radius:16px;border:1px solid var(--line);display:block;aspect-ratio:3/2;}
+  .gallery img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s var(--ease);}
+  .gallery a:hover img{transform:scale(1.06);}
+  .gallery .g-feature{grid-column:span 2;grid-row:span 2;aspect-ratio:auto;}
+  @media(max-width:720px){.equation{flex-direction:column;}.eq-op{transform:rotate(90deg);padding:4px 0;}.gallery{grid-template-columns:repeat(2,1fr);}.gallery .g-feature{grid-column:span 2;grid-row:auto;aspect-ratio:3/2;}}
+  @media (prefers-reduced-motion:reduce){.gallery img{transition:none;}}
+</style>
+</head>
+<body data-title-fr="Jonathan BALBAS · À propos" data-title-en="Jonathan BALBAS · About me">
+<a class="skip" href="#contenu"><span lang="fr">Aller au contenu</span><span lang="en">Skip to content</span></a>
+<canvas id="heart-field" aria-hidden="true"></canvas>
+<div class="page-wrap">
+
+<header class="site-header">
+  <div class="nav-inner">
+    <a class="brand" href="index.html" aria-label="Accueil, Jonathan BALBAS">
+      <svg class="heart-mark" viewBox="0 0 24 24" fill="currentColor" style="color:var(--red)" aria-hidden="true"><path d="M12 21s-7.5-4.9-10-9.6C.3 8 1.8 4.6 5.2 4.1 7.5 3.8 9.6 5 12 7.4 14.4 5 16.5 3.8 18.8 4.1c3.4.5 4.9 3.9 3.2 7.3C19.5 16.1 12 21 12 21z"/></svg>
+      <span class="brand-txt"><b>Jonathan BALBAS</b><span>United By Music</span></span>
+    </a>
+    <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    <nav aria-label="Menu principal">
+    <ul class="nav-links" id="menu">
+      <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+      <li><a href="cv.html" data-i18n="nav.cv">Parcours</a></li>
+      <li><a href="sae.html" data-i18n="nav.sae">SAÉ</a></li>
+      <li><a href="projets.html" data-i18n="nav.projets">Projets</a></li>
+      <li><a href="apropos.html" class="active" aria-current="page" data-i18n="nav.about">À propos</a></li>
+    </ul>
+    </nav>
+    <div class="nav-right">
+      <div class="lang-toggle" role="group" aria-label="Langue / Language">
+        <button data-lang="fr">FR</button>
+        <button data-lang="en">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="contenu">
+<section class="block container">
+  <div class="sec-head reveal act">
+    <span class="kicker" lang="fr">À propos</span><span class="kicker" lang="en">About me</span>
+    <h1 lang="fr">Pourquoi je fais <span class="grad-text">tout ça</span></h1>
+    <h1 lang="en">Why I do <span class="grad-text">all this</span></h1>
+    <p class="lead" lang="fr">La musique, l'Eurovision et l'informatique, pour moi, c'est la même histoire.</p>
+    <p class="lead" lang="en">Music, Eurovision and computing are, to me, one and the same story.</p>
+  </div>
+
+  <div class="act reveal">
+    <h2 lang="fr">La musique, tous les jours</h2><h2 lang="en">Music, every day</h2>
+    <p lang="fr">J'écoute de la musique du réveil jusqu'au soir. Elle peut changer une journée et réunir des milliers de personnes au même moment. J'en compose aussi un peu sur ordinateur.</p>
+    <p lang="en">I listen to music from morning to night. It can change a day and bring thousands of people together at the same moment. I also make a little music on my computer.</p>
+  </div>
+
+  <div class="act reveal" style="margin-top:40px">
+    <h2 lang="fr">L'Eurovision, la musique en grand</h2><h2 lang="en">Eurovision, music on a big stage</h2>
+    <p lang="fr">À l'Eurovision, il y a un public en direct, une scène et des lumières impressionnantes, et toute l'Europe qui regarde en même temps. C'est ce qui m'a donné envie de faire de la lumière avec <strong>Above The Sky</strong>, et c'est de là que vient l'idée de la <strong>Skynium Arena</strong>.</p>
+    <p lang="en">At Eurovision, there's a live audience, a stage, stunning lights, and all of Europe watching at once. That's what made me want to light shows with <strong>Above The Sky</strong>, and it's where the <strong>Skynium Arena</strong> idea comes from.</p>
+  </div>
+
+  <div class="act reveal" style="margin-top:40px">
+    <h2 lang="fr">L'informatique rend tout possible</h2><h2 lang="en">Computing makes it all possible</h2>
+    <p lang="fr">Sans informatique, pas de musique en streaming, pas de lumières DMX, pas de diffusion de l'Eurovision. C'est pour ça que je veux rendre la technologie accessible à tout le monde : c'est le but de <strong>Skynium</strong>.</p>
+    <p lang="en">Without computing, there's no music streaming, no DMX lighting, no Eurovision broadcast. That's why I want to make technology accessible to everyone: that's what <strong>Skynium</strong> is for.</p>
+  </div>
+</section>
+
+<section class="block container" style="padding-top:0">
+  <div class="equation reveal">
+    <div class="eq-card">
+      <svg class="eq-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+      <h3 lang="fr">La musique</h3><h3 lang="en">Music</h3>
+      <p lang="fr">L'émotion</p><p lang="en">Emotion</p>
+    </div>
+    <div class="eq-op" aria-hidden="true">+</div>
+    <div class="eq-card">
+      <svg class="eq-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3v2M4.2 7l1.4 1.4M19.8 7l-1.4 1.4M3 14h3M18 14h3"/><path d="M7 14a5 5 0 0 1 10 0v1a3 3 0 0 1-3 3h-4a3 3 0 0 1-3-3z"/><path d="M9 21h6"/></svg>
+      <h3 lang="fr">L'Eurovision</h3><h3 lang="en">Eurovision</h3>
+      <p lang="fr">Le direct et la lumière</p><p lang="en">Live and lights</p>
+    </div>
+    <div class="eq-op" aria-hidden="true">+</div>
+    <div class="eq-card">
+      <svg class="eq-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+      <h3 lang="fr">L'informatique</h3><h3 lang="en">Computing</h3>
+      <p lang="fr">Ce qui rend tout possible</p><p lang="en">What makes it possible</p>
+    </div>
+    <div class="eq-op" aria-hidden="true">=</div>
+    <div class="eq-card" style="border-color:rgba(255,17,38,.5);box-shadow:var(--shadow-red)">
+      <svg class="eq-ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.9-10-9.6C.3 8 1.8 4.6 5.2 4.1 7.5 3.8 9.6 5 12 7.4 14.4 5 16.5 3.8 18.8 4.1c3.4.5 4.9 3.9 3.2 7.3C19.5 16.1 12 21 12 21z"/></svg>
+      <h3 class="serif" style="font-size:1.3rem">United By Music</h3>
+      <p lang="fr">Ma devise</p><p lang="en">My motto</p>
+    </div>
+  </div>
+</section>
+
+<section class="block container" style="padding-top:0">
+  <div class="sec-head reveal" style="margin-bottom:30px">
+    <h2 lang="fr">L'Eurovision en images</h2><h2 lang="en">Eurovision in pictures</h2>
+  </div>
+  <div class="gallery reveal">
+    <a class="g-feature" href="assets/img/eurovision/image1.jpg" target="_blank" rel="noopener"><img src="assets/img/eurovision/image1.jpg" alt="Photo de l'Eurovision" loading="lazy"><span class="sr-only"> (agrandir dans un nouvel onglet)</span></a>
+    <a href="assets/img/eurovision/image2.jpg" target="_blank" rel="noopener"><img src="assets/img/eurovision/image2.jpg" alt="Photo de l'Eurovision" loading="lazy"><span class="sr-only"> (agrandir dans un nouvel onglet)</span></a>
+    <a href="assets/img/eurovision/image3.jpg" target="_blank" rel="noopener"><img src="assets/img/eurovision/image3.jpg" alt="Photo de l'Eurovision" loading="lazy"><span class="sr-only"> (agrandir dans un nouvel onglet)</span></a>
+    <a href="assets/img/eurovision/image5.jpg" target="_blank" rel="noopener"><img src="assets/img/eurovision/image5.jpg" alt="Photo de l'Eurovision" loading="lazy"><span class="sr-only"> (agrandir dans un nouvel onglet)</span></a>
+    <a href="assets/img/eurovision/image6.jpg" target="_blank" rel="noopener"><img src="assets/img/eurovision/image6.jpg" alt="Photo de l'Eurovision" loading="lazy"><span class="sr-only"> (agrandir dans un nouvel onglet)</span></a>
+    <a href="assets/img/eurovision/image7.jpg" target="_blank" rel="noopener"><img src="assets/img/eurovision/image7.jpg" alt="Photo de l'Eurovision" loading="lazy"><span class="sr-only"> (agrandir dans un nouvel onglet)</span></a>
+  </div>
+
+  <div class="grid cols-2" style="margin-top:30px">
+    <article class="card reveal">
+      <h3 lang="fr">Mon serveur et mes petits sites</h3><h3 lang="en">My server and small websites</h3>
+      <p lang="fr">J'aime gérer mon propre serveur et y mettre des petits sites utiles au quotidien : des outils, des portails, des automatisations.</p>
+      <p lang="en">I like running my own server and hosting small, useful websites on it: tools, portals, automations.</p>
+    </article>
+    <article class="card reveal">
+      <h3 lang="fr">Musique et vidéo</h3><h3 lang="en">Music and video</h3>
+      <p lang="fr">Je compose en MAO et je réalise des films avec Above The Sky. Un spectacle n'est rien sans la musique et l'image. <span class="ubm">United By Music ♥</span></p>
+      <p lang="en">I make computer music and films with Above The Sky. A show is nothing without music and pictures. <span class="ubm">United By Music ♥</span></p>
+    </article>
+  </div>
+  <aside class="explain e-red" aria-label="Explications des mots techniques">
+    <p class="ex-t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V16h8v-1.3A7 7 0 0 0 12 2z"/></svg><span lang="fr">En clair</span><span lang="en">In plain words</span></p>
+    <dl lang="fr">
+      <div><dt>DMX</dt><dd>le langage qui permet de piloter les lumières d'une scène depuis une console.</dd></div>
+      <div><dt>Streaming</dt><dd>écouter ou regarder en direct sur Internet, sans télécharger.</dd></div>
+      <div><dt>MAO</dt><dd>musique assistée par ordinateur : composer de la musique avec un logiciel.</dd></div>
+    </dl>
+    <dl lang="en">
+      <div><dt>DMX</dt><dd>the protocol used to control stage lights from a desk.</dd></div>
+      <div><dt>Streaming</dt><dd>listening or watching live over the internet, without downloading.</dd></div>
+      <div><dt>MAO</dt><dd>computer-assisted music: making music with software.</dd></div>
+    </dl>
+  </aside>
+
+  <div class="cta reveal" style="margin-top:48px">
+    <p class="serif" style="font-size:clamp(1.6rem,4vw,2.6rem);color:#fff;margin:.1em 0 .4em">United By Music</p>
+    <p class="lead" style="margin:0 auto 1.6em" lang="fr">Je veux continuer à rendre la technologie accessible, à créer des événements qui rassemblent et à aider ceux qui en ont besoin.</p>
+    <p class="lead" style="margin:0 auto 1.6em" lang="en">I want to keep making technology accessible, creating events that bring people together, and helping those who need it.</p>
+    <a class="btn btn-primary" href="projets.html"><span lang="fr">Voir mes projets</span><span lang="en">See my projects</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer" id="footer-placeholder"></footer>
+</div>
+
+<script src="assets/footer.js"></script>
+<script src="assets/hearts.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/skynium-data.js"></script>
+</body>
+</html>

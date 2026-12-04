@@ -1,5 +1,5 @@
 /* =====================================================================
-   hearts.js — Eurovision 2025 heart animations (canvas)
+   hearts.js · Eurovision 2025 heart animations (canvas)
    · Background field : regular grid of small twinkling red hearts
    · Floating hearts  : slow drifting hearts rising up
    · Hero mosaic      : big "heart of hearts" with a lub-dub heartbeat
@@ -112,7 +112,7 @@
   }
 
   /* ---------------- HERO MOSAIC (heart of hearts) ---------------- */
-  // Explicit heart bitmap (11 wide × 9 tall) — two lobes, centre notch, point.
+  // Explicit heart bitmap (11 wide × 9 tall): two lobes, centre notch, point.
   const HEART = [
     "01110001110",
     "11111111111",

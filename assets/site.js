@@ -1,5 +1,5 @@
 /* =====================================================================
-   site.js — shared chrome: language toggle, mobile nav, scroll reveal
+   site.js · shared chrome: language toggle, mobile nav, scroll reveal
    Content blocks use <... lang="fr"> / <... lang="en"> toggled via CSS.
    Small UI labels use [data-i18n] with the dictionary below.
    ===================================================================== */
@@ -8,16 +8,16 @@
 
   const I18N = {
     fr:{
-      "nav.home":"Accueil","nav.cv":"CV","nav.sae":"SAÉ","nav.labo":"Laboratoire",
-      "nav.projets":"Projets","nav.passions":"Passions","nav.why":"Manifeste",
+      "nav.home":"Accueil","nav.cv":"Parcours","nav.sae":"SAÉ",
+      "nav.projets":"Projets","nav.about":"À propos",
       "cta.cv":"Voir mon CV","cta.projects":"Découvrir mes projets","cta.contact":"Me contacter",
       "foot.nav":"Navigation","foot.eco":"L'écosystème","foot.connect":"Me suivre",
       "foot.rights":"Tous droits réservés.","foot.made":"Conçu avec",
       "dl.cv":"Télécharger mon CV (PDF)"
     },
     en:{
-      "nav.home":"Home","nav.cv":"Résumé","nav.sae":"SAÉ","nav.labo":"Lab",
-      "nav.projets":"Projects","nav.passions":"Passions","nav.why":"Manifesto",
+      "nav.home":"Home","nav.cv":"Journey","nav.sae":"SAÉ",
+      "nav.projets":"Projects","nav.about":"About",
       "cta.cv":"View my résumé","cta.projects":"Explore my projects","cta.contact":"Get in touch",
       "foot.nav":"Navigation","foot.eco":"The ecosystem","foot.connect":"Follow me",
       "foot.rights":"All rights reserved.","foot.made":"Crafted with",
@@ -27,7 +27,8 @@
 
   const root = document.documentElement;
   function getLang(){
-    const saved = localStorage.getItem("lang");
+    let saved = null;
+    try { saved = localStorage.getItem("lang"); } catch(e) {}
     if(saved === "fr" || saved === "en") return saved;
     return (navigator.language||"fr").toLowerCase().startsWith("en") ? "en" : "fr";
   }
@@ -50,7 +51,7 @@
     });
   }
 
-  function setLang(lang){ localStorage.setItem("lang", lang); apply(lang); }
+  function setLang(lang){ try { localStorage.setItem("lang", lang); } catch(e) {} apply(lang); }
 
   function initToggle(){
     document.querySelectorAll(".lang-toggle button").forEach(b=>{
@@ -62,8 +63,14 @@
     const burger = document.querySelector(".burger");
     const links = document.querySelector(".nav-links");
     if(!burger||!links) return;
-    burger.addEventListener("click", ()=> links.classList.toggle("open"));
-    links.querySelectorAll("a").forEach(a=> a.addEventListener("click", ()=> links.classList.remove("open")));
+    const setOpen = open => {
+      links.classList.toggle("open", open);
+      burger.setAttribute("aria-expanded", open ? "true" : "false");
+      burger.setAttribute("aria-label", open ? "Fermer le menu" : "Ouvrir le menu");
+    };
+    burger.addEventListener("click", ()=> setOpen(!links.classList.contains("open")));
+    links.querySelectorAll("a").forEach(a=> a.addEventListener("click", ()=> setOpen(false)));
+    document.addEventListener("keydown", e=>{ if(e.key === "Escape" && links.classList.contains("open")){ setOpen(false); burger.focus(); } });
   }
 
   function initReveal(){

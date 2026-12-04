@@ -1,6 +1,6 @@
 /**
- * SKYNIUM DATA — Consent Management Platform
- * Thème Portfolio "United By Music" (Eurovision 2025) — Dark / cœur rouge
+ * SKYNIUM DATA · Consent Management Platform
+ * Thème Portfolio "United By Music" (Eurovision 2025), Dark / cœur rouge
  * Logique inchangée (Matomo, consentement, cookies). Style + bilingue FR/EN.
  */
 
@@ -170,8 +170,8 @@
                             <span lang="fr">Respect de votre vie privée</span><span lang="en">Respecting your privacy</span>
                         </p>
                         <p class="sk-data-text">
-                            <span lang="fr">J'utilise <strong>Matomo</strong> — hébergé en France sur mon infrastructure <strong>IRIS</strong> — pour mesurer l'audience de façon anonyme. M'autorisez-vous ce suivi pour m'aider à améliorer ce portfolio&nbsp;? <span class="sk-data-ubm">United By Music&nbsp;♥</span></span>
-                            <span lang="en">I use <strong>Matomo</strong> — self-hosted in France on my own <strong>IRIS</strong> infrastructure — for anonymous audience measurement. Do you allow this tracking to help me improve this portfolio? <span class="sk-data-ubm">United By Music&nbsp;♥</span></span>
+                            <span lang="fr">J'utilise <strong>Matomo</strong>, hébergé en France sur mon infrastructure <strong>IRIS</strong>, pour mesurer l'audience de façon anonyme. M'autorisez-vous ce suivi pour m'aider à améliorer ce portfolio&nbsp;? <span class="sk-data-ubm">United By Music&nbsp;♥</span></span>
+                            <span lang="en">I use <strong>Matomo</strong>, self-hosted in France on my own <strong>IRIS</strong> infrastructure, for anonymous audience measurement. Do you allow this tracking to help me improve this portfolio? <span class="sk-data-ubm">United By Music&nbsp;♥</span></span>
                         </p>
                     </div>
                     <div class="sk-data-buttons">
